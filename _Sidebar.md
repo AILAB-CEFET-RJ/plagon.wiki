@@ -9,7 +9,7 @@
 **Documentação de Scripts**
 * [gen_pan_db_train.py](https://github.com/MLRG-CEFET-RJ/plagon/wiki/gen_pan_db_train)
 * [gen_stvecs_for_docs.py](https://github.com/MLRG-CEFET-RJ/plagon/wiki/gen_stvecs_for_docs)
-* [gen_metadata.py]()
+* [gen_metadata.py](https://github.com/MLRG-CEFET-RJ/plagon/wiki/gen_metadata)
 * [gen_tuples.py]()
 * [gen_triples.py]()
 * [gen_examples.py]()
