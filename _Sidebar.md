@@ -4,7 +4,7 @@
 
 **Documentação de Fluxo**
 * [Diagrama de fluxo](https://github.com/MLRG-CEFET-RJ/plagon/wiki/Diagrama-de-Fluxo)
-* [Scripts da Rede Neural/Dados gerados]()
+* [Scripts da Rede Neural/Dados gerados](https://github.com/MLRG-CEFET-RJ/plagon/wiki/Scripts-da-rede-Dados)
 
 **Documentação de Scripts**
 * [gen_pan_db_train.py]()
