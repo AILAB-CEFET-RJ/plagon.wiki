@@ -14,5 +14,5 @@
 * [gen_triples.py](https://github.com/MLRG-CEFET-RJ/plagon/wiki/gen_triples)
 * [gen_examples.py](https://github.com/MLRG-CEFET-RJ/plagon/wiki/gen_examples)
 * [train.py](https://github.com/MLRG-CEFET-RJ/plagon/wiki/train)
-* [gen_graphs.py]()
+* [gen_graphs.py](https://github.com/MLRG-CEFET-RJ/plagon/wiki/gen_graphs)
 
