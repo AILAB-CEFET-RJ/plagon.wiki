@@ -13,6 +13,6 @@
 * [gen_tuples.py](https://github.com/MLRG-CEFET-RJ/plagon/wiki/gen_tuples)
 * [gen_triples.py](https://github.com/MLRG-CEFET-RJ/plagon/wiki/gen_triples)
 * [gen_examples.py](https://github.com/MLRG-CEFET-RJ/plagon/wiki/gen_examples)
-* [train.py]()
+* [train.py](https://github.com/MLRG-CEFET-RJ/plagon/wiki/train)
 * [gen_graphs.py]()
 
