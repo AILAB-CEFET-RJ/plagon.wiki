@@ -7,7 +7,7 @@
 * [Scripts da Rede Neural/Dados gerados](https://github.com/MLRG-CEFET-RJ/plagon/wiki/Scripts-da-rede-Dados)
 
 **Documentação de Scripts**
-* [gen_pan_db_train.py]()
+* [gen_pan_db_train.py](https://github.com/MLRG-CEFET-RJ/plagon/wiki/gen_pan_db_train)
 * [gen_stvecs_for_docs.py]()
 * [gen_metadata.py]()
 * [gen_tuples.py]()
