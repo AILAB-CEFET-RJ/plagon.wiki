@@ -2,8 +2,8 @@ Esse script gera os vetores das sentenças presentes no conjunto de dados de tre
 
 ![stvecs](https://raw.githubusercontent.com/MLRG-CEFET-RJ/plagon/dev_pcs_jg/docs/stvecs.png)
 
-Em seu código é utilizado UniversalSentenceEncoder, uma classe capaz de fazer a leitura dos dados e carregá-los em embeds, formato de pesos utilizado para o tratamento das informações dos textos armazenadas em vetores.
+Em seu código é utilizado UniversalSentenceEncoder, uma classe capaz de fazer a leitura dos dados do pan_db e carregá-los em embeds, formato de pesos utilizado para o tratamento das informações dos textos armazenadas em vetores e exportadas em formato pickle.
 
 Método:
- * encode_sentence(self, sentence) - método para a leitura das sentenças/fragmentos do texto e carrega em embed para serem armazenados e retornados em np.array
+ * encode_sentence(self, sentence) - método para a leitura das sentenças/fragmentos do texto e carga dos embeds armazenados e retornados em np.array
  
