@@ -1,4 +1,4 @@
-# gen_pan_db_train
+# gen_pandb_train
 
 Esse script cria o database abaixo e aloca na pasta data/ do processo 
 
