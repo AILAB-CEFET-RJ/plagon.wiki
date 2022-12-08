@@ -24,7 +24,8 @@
 * models/siamese_model/model_arch.json
 * models/siamese_model/model_weights.hdf5
 
-### [gen_pandb_test.py]()
+### [gen_pandb_test.py](https://github.com/MLRG-CEFET-RJ/plagon/wiki/gen_pandb_test) - código para gerar database dos dados de test(PAN11 corpus test)
+* pan_db_test
 
 ### [gen_graphs.py](https://github.com/MLRG-CEFET-RJ/plagon/wiki/gen_graphs) - código para gerar os possíveis grafos a partir dos dados de teste (PAN11 corpus test) com o uso do modelo gerado (siamese_model)
 * graphs/doc*****.pkl
