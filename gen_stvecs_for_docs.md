@@ -1,7 +1,7 @@
-Esse script gera os vetores das sentenças presentes no conjunto de dados de treino
+Esse script gera os vetores das sentenças presentes no conjunto de dados de treino armazenados no pan_db
 
 ![stvecs](https://raw.githubusercontent.com/MLRG-CEFET-RJ/plagon/dev_pcs_jg/docs/stvecs.png)
 
-Seu código possui dois métodos:
- * create_tables(c) - cria o database gerando as tabelas presentes no pan_db
- * delete_db_file(filename) - apaga o antigo database caso queira sobrescrever ou rodar novamente o script
+Em seu código é utilizado UniversalSentenceEncoder, uma classe capaz de fazer a leitura dos dados e carregá-los em embeds, formato de pesos utilizado para o tratamento das informações dos textos armazenadas em vetores.
+ * encode_sentence(self, sentence) - método para a leitura das sentenças/fragmentos do texto e carrega em embed para serem armazenados e retornados em np.array
+ 
