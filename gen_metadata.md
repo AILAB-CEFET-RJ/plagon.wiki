@@ -6,6 +6,7 @@ Esse script gera o metadata dos dados presentes no pan_db em um formato pkl atra
   > 4. 'isplag_flags' - flag de plágio para sentença/fragmento
 
 Arquivo gerado:
+
 ![metadata](https://raw.githubusercontent.com/MLRG-CEFET-RJ/plagon/dev_pcs_jg/docs/metadata.png)
 
 Método:
