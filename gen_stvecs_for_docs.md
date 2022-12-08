@@ -1,6 +1,6 @@
-Esse script cria o database abaixo e aloca na pasta data/ do processo 
+Esse script gera os vetores das sentenças presentes no conjunto de dados de treino
 
-![pan_db](https://raw.githubusercontent.com/MLRG-CEFET-RJ/plagon/dev_pcs_jg/docs/database_train.png)
+![stvecs](https://raw.githubusercontent.com/MLRG-CEFET-RJ/plagon/dev_pcs_jg/docs/stvecs.png)
 
 Seu código possui dois métodos:
  * create_tables(c) - cria o database gerando as tabelas presentes no pan_db
