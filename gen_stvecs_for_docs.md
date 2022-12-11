@@ -1,4 +1,4 @@
-Esse script gera os vetores das sentenças presentes no conjunto de dados de treino armazenados no pan_db
+Script que gera os vetores das sentenças presentes no conjunto de dados de treino armazenados no pan_db.
 
 ![stvecs](https://raw.githubusercontent.com/MLRG-CEFET-RJ/plagon/dev_pcs_jg/docs/stvecs.png)
 
