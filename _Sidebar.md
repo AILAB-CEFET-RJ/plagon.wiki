@@ -17,3 +17,6 @@
 * [gen_pandb_test.py](https://github.com/MLRG-CEFET-RJ/plagon/wiki/gen_pandb_test)
 * [gen_graphs.py](https://github.com/MLRG-CEFET-RJ/plagon/wiki/gen_graphs)
 
+**Alterações realizadas**
+* [Universal Sentence Encoder]()
+
