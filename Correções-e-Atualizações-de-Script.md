@@ -8,11 +8,13 @@ Incluímos um script faltante para o funcionamento do treinamento da rede, o [ge
 
 * [Commit - inclusão gen_examples.py](https://github.com/MLRG-CEFET-RJ/plagon/commit/fd8ff15fffaf3a3d4895f9085b6dfebb0d2588c0)
 
-Os scritps gen_metadata e gen_graphs foram parametrizados 
+Os scritps gen_metadata, gen_graphs e gen_tuples foram parametrizados 
 
-* [Commit - parametrização](https://github.com/MLRG-CEFET-RJ/plagon/commit/6ffb75a2dc8792e909ce551b31b8910e934f9249) 
+* [Commit - parametrização gen_graphs e gen_metadata](https://github.com/MLRG-CEFET-RJ/plagon/commit/6ffb75a2dc8792e909ce551b31b8910e934f9249) 
+* [Commit - parametrização gen_tuples](https://github.com/MLRG-CEFET-RJ/plagon/commit/ddc409bc3387c0d67a0e8a76fbfe17d27c490242)
 
-Foi aplicado uma correção no [gen_pandb_train]() para corrigir o salvamento dos dados de offset e length das sentenças plagiadas dos XML
+Foi aplicado uma correção no [gen_pandb_train](https://github.com/MLRG-CEFET-RJ/plagon/wiki/gen_pandb_train) para corrigir o salvamento dos dados de offset e length das sentenças plagiadas dos XML
 
 * [Commit - Correção gen_pandb_train](https://github.com/MLRG-CEFET-RJ/plagon/commit/5dc6942631374d828ed916ec369a7d478252b129)
+
  
