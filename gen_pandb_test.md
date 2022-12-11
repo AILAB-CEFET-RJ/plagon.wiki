@@ -1,4 +1,4 @@
-Esse script cria o database de teste e aloca na pasta data/ do processo 
+Esse script cria o database de teste com os dados extraídos do PAN11 corpus test e aloca na pasta data/ do processo. 
 
 ![database_test](https://raw.githubusercontent.com/MLRG-CEFET-RJ/plagon/dev_pcs_jg/docs/database_test.png)
 
