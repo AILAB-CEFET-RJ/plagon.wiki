@@ -1,1 +1,1 @@
-Para conhecer a documentação, utilize a navbar a direita 
+Para conhecer a documentação, utilize a sidebar ao lado
