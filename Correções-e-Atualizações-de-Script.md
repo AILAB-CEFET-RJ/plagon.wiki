@@ -17,4 +17,11 @@ Foi aplicado uma correção no [gen_pandb_train](https://github.com/MLRG-CEFET-R
 
 * [Commit - Correção gen_pandb_train](https://github.com/MLRG-CEFET-RJ/plagon/commit/5dc6942631374d828ed916ec369a7d478252b129)
 
+Incluímos o script de criação do database de teste
+
+* [Commit - inclusão gen_pandb_test](https://github.com/MLRG-CEFET-RJ/plagon/commit/b33cda36a3091447d6098b7e3cd9e998df00d185)
+
+Houve um ajuste n índice para pegar similaridade vinda das triplas, aparentemente ele estava indexado de forma errada
+
+* [Commit - index similaridade](https://github.com/MLRG-CEFET-RJ/plagon/commit/f876fbb7f9073d6b72f361ad60b48d94532f4c53)
  
