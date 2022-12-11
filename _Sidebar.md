@@ -18,5 +18,5 @@
 * [gen_graphs.py](https://github.com/MLRG-CEFET-RJ/plagon/wiki/gen_graphs)
 
 **Alterações realizadas**
-* [Universal Sentence Encoder]()
+* [Universal Sentence Encoder](https://github.com/MLRG-CEFET-RJ/plagon/wiki/Universal-Sentence-Encoder)
 
