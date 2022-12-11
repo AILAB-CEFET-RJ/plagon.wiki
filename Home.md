@@ -1,1 +1,1 @@
-#Welcome to the Plagon Wiki!
+# Bem vindo ao Plagon Wiki!
