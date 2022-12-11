@@ -1,4 +1,4 @@
-Esse script realiza o tratamento dos dados que serão utilizados para o treinamento, teste e validação da rede neural, gerando dados em formato .npy com os nomes ID**********.npy tal que cada arquivo é uma combinação entre duas triplas de um documento.
+Script que realiza o tratamento dos dados que serão utilizados para o treinamento, teste e validação da rede neural, gerando dados em formato .npy com os nomes ID**********.npy tal que cada arquivo é uma combinação entre duas triplas de um documento.
 
 Arquivos gerados:
 
