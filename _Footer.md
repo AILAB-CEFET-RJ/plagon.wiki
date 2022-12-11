@@ -1,1 +1,0 @@
-Para conhecer a documentação, utilize a sidebar ao lado
