@@ -20,3 +20,4 @@
 **Alterações realizadas**
 * [Universal Sentence Encoder](https://github.com/MLRG-CEFET-RJ/plagon/wiki/Universal-Sentence-Encoder)
 * [Correções e Atualizações de Script](https://github.com/MLRG-CEFET-RJ/plagon/wiki/Corre%C3%A7%C3%B5es-e-Atualiza%C3%A7%C3%B5es-de-Script)
+* [Pendências]()
