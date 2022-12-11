@@ -4,6 +4,5 @@ Durante o desenvolvimento do projeto foi preciso realizar algumas atualizações
 
 Foi incluso o Universal Sentence Encode (existe uma page própria tratando a respeito desse nesse [link](https://github.com/MLRG-CEFET-RJ/plagon/wiki/Universal-Sentence-Encoder))
 
-
-
+Incluímos um script faltante para o funcionamento do treinamento da rede, o [gen_examples]()
  
