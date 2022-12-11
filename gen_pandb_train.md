@@ -1,4 +1,4 @@
-Esse script cria o database de treino e aloca na pasta data/ do processo 
+Esse script cria o database de treino com os dados extraídos do PAN11 corpus train e aloca na pasta data/ do processo 
 
 ![pan_db](https://raw.githubusercontent.com/MLRG-CEFET-RJ/plagon/dev_pcs_jg/docs/database_train.png)
 
