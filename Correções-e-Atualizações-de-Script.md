@@ -1,14 +1,18 @@
 Durante o desenvolvimento do projeto foi preciso realizar algumas atualizações, uma delas foi o dockerfile com as configurações de dependências necessárias para o projeto funcionar com o docker.
 
-* [Commit com a alteração Dockerfile](https://github.com/MLRG-CEFET-RJ/plagon/commit/731f2806f24d32eba2e0828cdfcb4e4160656cfe)
+* [Commit - alteração Dockerfile](https://github.com/MLRG-CEFET-RJ/plagon/commit/731f2806f24d32eba2e0828cdfcb4e4160656cfe)
 
 Foi incluso o Universal Sentence Encode (existe uma page própria tratando a respeito desse nesse [link](https://github.com/MLRG-CEFET-RJ/plagon/wiki/Universal-Sentence-Encoder))
 
-Incluímos um script faltante para o funcionamento do treinamento da rede, o [gen_examples]()
+Incluímos um script faltante para o funcionamento do treinamento da rede, o [gen_examples](https://github.com/MLRG-CEFET-RJ/plagon/wiki/gen_examples)
 
-* [Commit de inclusão gen_examples.py](https://github.com/MLRG-CEFET-RJ/plagon/commit/fd8ff15fffaf3a3d4895f9085b6dfebb0d2588c0)
+* [Commit - inclusão gen_examples.py](https://github.com/MLRG-CEFET-RJ/plagon/commit/fd8ff15fffaf3a3d4895f9085b6dfebb0d2588c0)
 
 Os scritps gen_metadata e gen_graphs foram parametrizados 
 
-* [commit parametrização](https://github.com/MLRG-CEFET-RJ/plagon/commit/6ffb75a2dc8792e909ce551b31b8910e934f9249) 
+* [Commit - parametrização](https://github.com/MLRG-CEFET-RJ/plagon/commit/6ffb75a2dc8792e909ce551b31b8910e934f9249) 
+
+Foi aplicado uma correção no [gen_pandb_train]() para corrigir o salvamento dos dados de offset e length das sentenças plagiadas dos XML
+
+* [Commit - Correção gen_pandb_train](https://github.com/MLRG-CEFET-RJ/plagon/commit/5dc6942631374d828ed916ec369a7d478252b129)
  
