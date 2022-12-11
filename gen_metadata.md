@@ -1,4 +1,4 @@
-Esse script gera o metadata dos dados presentes no pan_db em um formato pkl através de um dicionário
+Script para gerar o metadata dos dados como um dicionário em um formato pkl, utiliza como input o pan_db
 * metadata_dict
   > 1. 'sentences_ids' - ids das sentenças/fragmentos de texto salvos no database pan_db 
   > 2. 'article_ids' - ids dos artigos presentes no database pan_db
