@@ -1,4 +1,4 @@
-Script para gerar as tuplas em formato .pkl dos dados presentes no pan_db armazenando id do documento/artigo, ids de sentenças plagiadas e ids de sentenças originais do documento utilizando o metadata.pkl como input.
+Script para gerar as tuplas em formato .pkl das informações presentes no pan_db armazenando id do documento/artigo, ids de sentenças plagiadas e ids de sentenças originais do documento utilizando o metadata.pkl como input.
 
 
 Arquivos gerados:
